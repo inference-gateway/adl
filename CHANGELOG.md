@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.29.3](https://github.com/inference-gateway/adl/compare/v0.29.2...v0.29.3) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **docs:** bump vite override to 6.4.6 for security alerts ([#233](https://github.com/inference-gateway/adl/issues/233)) ([c6596f5](https://github.com/inference-gateway/adl/commit/c6596f523f9d2ccb32f4768caa30c48a931a288e))
+
+### 👷 CI
+
+* align Dependabot schedule and grouping ([#229](https://github.com/inference-gateway/adl/issues/229)) ([a3b9775](https://github.com/inference-gateway/adl/commit/a3b977567eca9d113ef3579333530f4cd77de568))
+* set up orchestrators from repos.yaml ([#230](https://github.com/inference-gateway/adl/issues/230)) ([50c7bba](https://github.com/inference-gateway/adl/commit/50c7bba84a9bf78aa2514a49cb2fe6fb8b4a0d9c))
+
+### 📚 Documentation
+
+* **agents:** refresh AGENTS.md with orchestrators, layout, and formatting caveats ([#231](https://github.com/inference-gateway/adl/issues/231)) ([0ab647f](https://github.com/inference-gateway/adl/commit/0ab647fc1fd0eee5cc4969ad9611ef169b3406b1))
+
+### 🔧 Miscellaneous
+
+* **deps:** bump actions/create-github-app-token ([#234](https://github.com/inference-gateway/adl/issues/234)) ([79c2af4](https://github.com/inference-gateway/adl/commit/79c2af4c3e749cad0faf2b30b4f02bdb63b62a99))
+* **deps:** bump claude-code 2.1.308 -> 2.1.318 ([#226](https://github.com/inference-gateway/adl/issues/226)) ([99e75eb](https://github.com/inference-gateway/adl/commit/99e75ebfa7e7a8f95a0c6cd0764b4909be9b7b2d))
+* **deps:** bump flox dependencies to latest ([#227](https://github.com/inference-gateway/adl/issues/227)) ([6421da4](https://github.com/inference-gateway/adl/commit/6421da4bd3f00702630d03600825442827bce0b3))
+* **deps:** bump flox dependencies to latest ([#228](https://github.com/inference-gateway/adl/issues/228)) ([6d21a1d](https://github.com/inference-gateway/adl/commit/6d21a1d27f486e068beed9faea93d6e9324d9ad7))
+* **hooks:** make pre-commit hook executable in the index ([#232](https://github.com/inference-gateway/adl/issues/232)) ([7c73f16](https://github.com/inference-gateway/adl/commit/7c73f163cfadabeaaf3799330a144b75234b75d9))
+
 ## [0.29.2](https://github.com/inference-gateway/adl/compare/v0.29.1...v0.29.2) (2026-11-10)
 
 ### 👷 CI
