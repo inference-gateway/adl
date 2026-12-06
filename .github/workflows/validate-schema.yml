@@ -26,7 +26,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "24.15.0"
+          node-version: "24.22.3"
 
       - name: Install ajv
         run: npm install --no-save ajv@8 ajv-cli@5 ajv-formats@3
@@ -47,7 +47,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "24.15.0"
+          node-version: "24.22.3"
 
       - name: Check formatting with Prettier
         run: npx --yes prettier@3.8.3 --check .
